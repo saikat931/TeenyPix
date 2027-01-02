@@ -46,6 +46,7 @@ $navItems = [
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="--vyB3Sc3L6GNhSpRsElBhE_jYI6jU9L9TY0OTmFh1Y">
 <?php if (!empty($pageBaseHref)): ?>
     <base href="<?= htmlspecialchars((string)$pageBaseHref, ENT_QUOTES, 'UTF-8') ?>">
 <?php endif; ?>
